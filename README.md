@@ -235,4 +235,4 @@ Plataforma web acadÃªmica responsiva para monitoramento de pacientes e gestÃ£o d
 =======
 >>>>>>> marsol/main
 
-- Documentação do projeto: Sandro Brandão Rodrigues Júnior
+- DocumentaÃ§Ã£o do projeto: Sandro BrandÃ£o Rodrigues JÃºnior
