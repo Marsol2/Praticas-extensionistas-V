@@ -163,10 +163,19 @@ Plataforma web acadêmica responsiva para monitoramento de pacientes e gestão d
 # SHOW TABLES;
 
 ## Conferir os dados salvos nas tabelas.
-# SELECT * FROM usuarios;
+USE pulsevida;
+SET NAMES utf8mb4;
+
 # SELECT * FROM agendamentos;
-# SELECT * FROM metricas_usuario;
 # SELECT * FROM atendimentos;
+# SELECT * FROM chamados_emergencia;
+# SELECT * FROM metricas_usuario;
+# SELECT * FROM pesquisas;
+# SELECT * FROM rede_municipal_saquarema;
+# SELECT * FROM schema_migrations;
+# SELECT * FROM sessoes;
+# SELECT * FROM usuarios;
+
 
 ##| SELECT id, nome, usuario, tipo, especialidade, crm, ativo, criado_em
     FROM usuarios
